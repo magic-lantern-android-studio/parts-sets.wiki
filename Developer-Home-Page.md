@@ -16,8 +16,8 @@ The following Magic Lantern Android Studio libraries must first be built prior t
 * Android Magic Lantern Core Math Utility Library, **mlmath.jar** (see build instructions for [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page))
 * Android Magic Lantern Core Runtime Engine Library, **mlert.jar** (see build instructions for [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page))
 * Android Magic Lantern Application Framework Base Library, **parts.jar** (see build instructions for [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page))
-* Android Magic Lantern Application Framework Roles Library (see build instructions for [roles.jar](https://github.com/magic-lantern-android-studio/parts-roles/wiki/Developer-Home-Page))
-* Android Magic Lantern Application Framework Stages Library (see build instructions for [stages.jar](https://github.com/magic-lantern-android-studio/parts-stages/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Roles Library, **roles.jar** (see build instructions for [roles.jar](https://github.com/magic-lantern-android-studio/parts-roles/wiki/Developer-Home-Page))
+* Android Magic Lantern Application Framework Stages Library, **stages.jar** (see build instructions for [stages.jar](https://github.com/magic-lantern-android-studio/parts-stages/wiki/Developer-Home-Page))
 
 ## Build Application Framework Sets Library
 
