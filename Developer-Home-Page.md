@@ -2,6 +2,7 @@ This page provides information on developing the Magic Lantern Android Studio **
 
 # Table of Contents
 
+* [Dependencies](#dependencies)
 * [Build Application Framework Sets Library](#build-application-framework-sets-library)
   * [Export Jars](#export-jars)
     * [Export Sources Jar](#export-sources-jar)
