@@ -8,6 +8,16 @@ This page provides information on developing the Magic Lantern Android Studio **
   * [Stage Jars](#stage-jars)
 * [Unit Testing](#unit-testing)
 
+## Dependencies
+
+The following Magic Lantern Android Studio libraries must first be built prior to building the sets.jar library.
+
+* [mlmath.jar](https://github.com/magic-lantern-android-studio/core-math/wiki/Developer-Home-Page)
+* [mlert.jar](https://github.com/magic-lantern-android-studio/core-runtime/wiki/Developer-Home-Page)
+* [parts.jar](https://github.com/magic-lantern-android-studio/parts-base/wiki/Developer-Home-Page)
+* [roles.jar](https://github.com/magic-lantern-android-studio/parts-roles/wiki/Developer-Home-Page)
+* [stages.jar](https://github.com/magic-lantern-android-studio/parts-stages/wiki/Developer-Home-Page)
+
 ## Build Application Framework Sets Library
 
 To build the Magic Lantern Base library, ***sets.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-sets"**. In the Android Studio launch screen, select **"Open an Existing Project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-sets"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-sets"* project in the **"Project"** window (you may need to expand this Window to see the project). By default, the project should successfully build.
